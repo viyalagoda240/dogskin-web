@@ -51,7 +51,7 @@ The API only accepts browser requests from addresses you list. In the **dogskin-
 
 **Settings → Environment Variables → `CORS_ORIGINS`** =
 ```
-https://dogskin-web.vercel.app,http://localhost:5173
+https://dogskin-web-xi.vercel.app,http://localhost:5173
 ```
 (use your real portal address), then **Redeploy** the API. Without this, the portal shows "Cannot reach the server" in the browser even though the API works.
 
